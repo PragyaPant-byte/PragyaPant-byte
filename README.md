@@ -8,18 +8,18 @@
 
 - 👨‍💻 All of my projects are available at **https://PragyaPant-byte.github.io/portfolio/**
 
-- 📫 How to reach me *pantvivek098@gmail.com*
+- 📫 How to reach me *pragyapant2007@gmail.com*
 
 - ⚡ Fun fact *I think I’m funny, and my console occasionally agrees.*
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 
-<a href="https://twitter.com/vivekpant" target="blank">
+<a href="#" target="blank">
   <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="twitter" height="30" width="40" />
 </a>
 
-<a href="https://linkedin.com/in/vivekpantt" target="blank">
+<a href="#" target="blank">
   <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" />
 </a>
 
@@ -27,11 +27,11 @@
   <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="instagram" height="30" width="40" />
 </a>
 
-<a href="https://www.youtube.com/c/vivekpant" target="blank">
+<a href="#" target="blank">
   <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="youtube" height="30" width="40" />
 </a>
 
-<a href="https://www.leetcode.com/vivekpant__" target="blank">
+<a href="https://www.leetcode.com/pragyapant" target="blank">
   <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="leetcode" height="30" width="40" />
 </a>
 
